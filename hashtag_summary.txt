@@ -1,11 +1,11 @@
-Hashtag summary — 50 tags, 806 tagged songs
+Hashtag summary — 51 tags, 818 tagged songs
 ========================================
-#Rock: 152
-#Alternative: 128
-#Pop: 96
-#Metal: 85
+#Rock: 156
+#Alternative: 129
+#Pop: 98
+#Metal: 86
 #HipHop/rap: 58
-#Soundtrack: 34
+#Soundtrack: 35
 #Singer/songwriter: 31
 #Jazz: 28
 #R&b/soul: 27
@@ -13,9 +13,9 @@ Hashtag summary — 50 tags, 806 tagged songs
 #Electronic: 22
 #Farsi: 16
 #Country: 14
+#Indie: 8
 #Children'sMusic: 7
 #Worldwide: 7
-#Indie: 7
 #DeathMetal/blackMetal: 6
 #JPop: 5
 #Punk: 5
@@ -24,6 +24,7 @@ Hashtag summary — 50 tags, 806 tagged songs
 #Lullabies: 3
 #Dance: 3
 #Folk: 3
+#Anime: 3
 #AlternativeFolk: 2
 #EasyListening: 2
 #KPop: 2
@@ -32,7 +33,6 @@ Hashtag summary — 50 tags, 806 tagged songs
 #Electronica: 2
 #ProgRock/artRock: 2
 #Soul: 2
-#Anime: 2
 #AdultContemporary: 1
 #MúsicaMexicana: 1
 #Turkish: 1
@@ -50,3 +50,4 @@ Hashtag summary — 50 tags, 806 tagged songs
 #Nature: 1
 #ClassicalCrossover: 1
 #UrbanoLatino: 1
+#Holiday: 1
