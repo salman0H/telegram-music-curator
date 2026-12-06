@@ -1,4 +1,4 @@
-Hashtag summary — 51 tags, 846 tagged songs
+Hashtag summary — 52 tags, 847 tagged songs
 ========================================
 #Rock: 164
 #Alternative: 135
@@ -51,3 +51,4 @@ Hashtag summary — 51 tags, 846 tagged songs
 #ClassicalCrossover: 1
 #UrbanoLatino: 1
 #Holiday: 1
+#Funk: 1
