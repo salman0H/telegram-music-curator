@@ -1,12 +1,12 @@
-Hashtag summary — 52 tags, 867 tagged songs
+Hashtag summary — 52 tags, 871 tagged songs
 ========================================
 #Rock: 171
 #Alternative: 137
-#Pop: 105
+#Pop: 107
 #Metal: 89
-#HipHop/rap: 62
+#HipHop/rap: 63
 #Soundtrack: 37
-#Singer/songwriter: 32
+#Singer/songwriter: 33
 #R&b/soul: 31
 #Jazz: 28
 #OriginalScore: 26
