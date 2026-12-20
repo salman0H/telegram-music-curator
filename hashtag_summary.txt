@@ -1,10 +1,10 @@
-Hashtag summary — 54 tags, 937 tagged songs
+Hashtag summary — 56 tags, 944 tagged songs
 ========================================
-#Rock: 187
+#Rock: 190
 #Alternative: 149
 #Pop: 115
 #Metal: 105
-#HipHop/rap: 66
+#HipHop/rap: 67
 #Soundtrack: 39
 #Singer/songwriter: 33
 #R&b/soul: 32
@@ -34,6 +34,7 @@ Hashtag summary — 54 tags, 937 tagged songs
 #Ambient: 2
 #Electronica: 2
 #ProgRock/artRock: 2
+#HipHop: 2
 #ClassicalCrossover: 2
 #AdultContemporary: 1
 #MúsicaMexicana: 1
@@ -44,7 +45,6 @@ Hashtag summary — 54 tags, 937 tagged songs
 #AfroBeat: 1
 #Classical: 1
 #Rap: 1
-#HipHop: 1
 #NeoSoul: 1
 #SoundEffects: 1
 #ChansonInRussian: 1
@@ -54,3 +54,5 @@ Hashtag summary — 54 tags, 937 tagged songs
 #Funk: 1
 #LatinRap: 1
 #TraditionalFolk: 1
+#Latin: 1
+#Flamenco: 1
